@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/header.svg" alt="lorsh07 — Developer" width="100%" />
+  <img src="header.svg" alt="lorsh07 — Developer" width="100%" />
 </div>
 
 <br />
@@ -11,10 +11,10 @@
 </div>
 
 <div align="center">
-  <img src="assets/accent-line.svg" alt="" width="100%" />
+  <img src="accent-line.svg" alt="" width="100%" />
 </div>
 
-<img src="assets/tech-stack-title.svg" alt="Tech Stack" width="190" />
+<img src="tech-stack-title.svg" alt="Tech Stack" width="190" />
 
 **Languages**
 
